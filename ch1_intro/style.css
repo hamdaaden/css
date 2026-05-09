@@ -1,0 +1,15 @@
+h1 {
+  color: blue;
+}
+#thirdone {
+  color: green; 
+  /* i like green */
+
+}
+.red-ones {
+  color: red; /* the boss wants red */
+}
+*{
+    font-size: 50px;
+    text-decoration: underline;
+}
